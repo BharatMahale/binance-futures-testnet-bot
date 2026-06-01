@@ -1,20 +1,20 @@
-# Binance Futures Testnet Trading Bot
+# Binance Futures Trading Bot
 
-## Setup
+## Features
+- Market Orders
+- Limit Orders
+- BUY / SELL
+- Logging
+- Error Handling
+
+## Installation
 
 pip install -r requirements.txt
 
-Create .env file
-
-BINANCE_API_KEY=
-BINANCE_API_SECRET=
-
-## Run
-
-Market Order:
+## Run Market Order
 
 python cli.py --symbol BTCUSDT --side BUY --type MARKET --quantity 0.001
 
-Limit Order:
+## Run Limit Order
 
 python cli.py --symbol BTCUSDT --side SELL --type LIMIT --quantity 0.001 --price 120000
